@@ -30,12 +30,12 @@ I work on cloud infrastructure and delivery pipelines, mainly on AWS and Azure, 
 <!-- FEATURED:START -->
 | Project | Description | Languages |
 | --- | --- | --- |
+| [kelvinmanavar/shopverse\-aws\-eks\-infrastructure](https://github.com/kelvinmanavar/shopverse-aws-eks-infrastructure) | Production\-oriented AWS infrastructure for Shopverse project using Terraform, Amazon EKS, VPC, RDS, and GitHub Actions CI/CD automation\. | HCL |
 | [kelvinmanavar/kelvinmanavar](https://github.com/kelvinmanavar/kelvinmanavar) |  | Python |
 | [kelvinmanavar/terraform\-projects](https://github.com/kelvinmanavar/terraform-projects) | A comprehensive collection of AWS architecture patterns designed using Terraform \(Infrastructure as Code\)\. | HCL |
 | [kelvinmanavar/secret\-remove](https://github.com/kelvinmanavar/secret-remove) | Step\-by\-step guide to remove accidentally committed secrets \(\.env, API keys\) from a Git repository and its history using git\-filter\-repo\. |  |
 | [kelvinmanavar/django\-celery\-app\-github\-action](https://github.com/kelvinmanavar/django-celery-app-github-action) | Django web application with Celery workers deployed on AWS EC2 using Auto Scaling Groups and Launch Templates, with CI/CD powered by GitHub Actions and AWS CodeDeploy\. | SCSS, CSS, HTML, Python |
 | [kelvinmanavar/secretManager\_secretRotate](https://github.com/kelvinmanavar/secretManager_secretRotate) | Lambda function for rotating secrets | Python |
-| [kelvinmanavar/shopverse\-application](https://github.com/kelvinmanavar/shopverse-application) | Shopverse application source code, Docker configurations, Kubernetes manifests, Helm charts, and CI/CD pipelines for deploying containerized workloads to AWS EKS\. | JavaScript, Go, CSS, HTML |
 <!-- FEATURED:END -->
 
 ## GitHub Stats
@@ -49,9 +49,9 @@ _All figures are public contributions._
 
 | Metric | Count |
 |---|---:|
-| Total commits | 261 |
-| Pull requests opened | 12 |
-| Pull requests merged | 12 |
+| Total commits | 263 |
+| Pull requests opened | 14 |
+| Pull requests merged | 14 |
 | Issues opened | 1 |
 | Code reviews | 0 |
 | Repositories contributed to | 20 |
@@ -61,12 +61,12 @@ _All figures are public contributions._
 
 | Language | Share |
 |---|---:|
-| PHP | 63.5% |
+| PHP | 63.4% |
 | JavaScript | 19.1% |
 | CSS | 11.9% |
 | SCSS | 2.6% |
 | HTML | 1.1% |
-| Blade | 0.7% |
+| Blade | 0.8% |
 | Python | 0.5% |
 | HCL | 0.4% |
 
@@ -74,7 +74,7 @@ _All figures are public contributions._
 </tr>
 </table>
 
-**Current streak:** 0 days · **Longest streak:** 7 days
+**Current streak:** 1 days · **Longest streak:** 7 days
 <!-- STATS:END -->
 
 ## Connect
