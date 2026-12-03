@@ -30,8 +30,8 @@ I work on cloud infrastructure and delivery pipelines, mainly on AWS and Azure, 
 <!-- FEATURED:START -->
 | Project | Description | Languages |
 | --- | --- | --- |
-| [kelvinmanavar/shopverse\-aws\-eks\-infrastructure](https://github.com/kelvinmanavar/shopverse-aws-eks-infrastructure) | Production\-oriented AWS infrastructure for Shopverse project using Terraform, Amazon EKS, VPC, RDS, and GitHub Actions CI/CD automation\. | HCL |
 | [kelvinmanavar/kelvinmanavar](https://github.com/kelvinmanavar/kelvinmanavar) |  | Python |
+| [kelvinmanavar/shopverse\-aws\-eks\-infrastructure](https://github.com/kelvinmanavar/shopverse-aws-eks-infrastructure) | Production\-oriented AWS infrastructure for Shopverse project using Terraform, Amazon EKS, VPC, RDS, and GitHub Actions CI/CD automation\. | HCL |
 | [kelvinmanavar/terraform\-projects](https://github.com/kelvinmanavar/terraform-projects) | A comprehensive collection of AWS architecture patterns designed using Terraform \(Infrastructure as Code\)\. | HCL |
 | [kelvinmanavar/secret\-remove](https://github.com/kelvinmanavar/secret-remove) | Step\-by\-step guide to remove accidentally committed secrets \(\.env, API keys\) from a Git repository and its history using git\-filter\-repo\. |  |
 | [kelvinmanavar/django\-celery\-app\-github\-action](https://github.com/kelvinmanavar/django-celery-app-github-action) | Django web application with Celery workers deployed on AWS EC2 using Auto Scaling Groups and Launch Templates, with CI/CD powered by GitHub Actions and AWS CodeDeploy\. | SCSS, CSS, HTML, Python |
@@ -74,7 +74,7 @@ _All figures are public contributions._
 </tr>
 </table>
 
-**Current streak:** 2 days · **Longest streak:** 7 days
+**Current streak:** 0 days · **Longest streak:** 7 days
 <!-- STATS:END -->
 
 ## Connect
