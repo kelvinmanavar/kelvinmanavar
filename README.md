@@ -30,8 +30,8 @@ I work on cloud infrastructure and delivery pipelines, mainly on AWS and Azure, 
 <!-- FEATURED:START -->
 | Project | Description | Languages |
 | --- | --- | --- |
-| [kelvinmanavar/shopverse\-application](https://github.com/kelvinmanavar/shopverse-application) | Shopverse application source code, Docker configurations, Kubernetes manifests, Helm charts, and CI/CD pipelines for deploying containerized workloads to AWS EKS\. | JavaScript, Go, Shell, CSS |
 | [kelvinmanavar/kelvinmanavar](https://github.com/kelvinmanavar/kelvinmanavar) |  | Python |
+| [kelvinmanavar/shopverse\-application](https://github.com/kelvinmanavar/shopverse-application) | Shopverse application source code, Docker configurations, Kubernetes manifests, Helm charts, and CI/CD pipelines for deploying containerized workloads to AWS EKS\. | JavaScript, Go, Shell, CSS |
 | [kelvinmanavar/shopverse\-aws\-eks\-infrastructure](https://github.com/kelvinmanavar/shopverse-aws-eks-infrastructure) | Production\-oriented AWS infrastructure for Shopverse project using Terraform, Amazon EKS, VPC, RDS, and GitHub Actions CI/CD automation\. | HCL |
 | [kelvinmanavar/terraform\-projects](https://github.com/kelvinmanavar/terraform-projects) | A comprehensive collection of AWS architecture patterns designed using Terraform \(Infrastructure as Code\)\. | HCL |
 | [kelvinmanavar/secret\-remove](https://github.com/kelvinmanavar/secret-remove) | Step\-by\-step guide to remove accidentally committed secrets \(\.env, API keys\) from a Git repository and its history using git\-filter\-repo\. |  |
